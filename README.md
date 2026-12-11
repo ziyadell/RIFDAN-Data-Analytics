@@ -2,7 +2,9 @@
 
 **From data to sustainable giving.** RIFDAN explores a historical sample of **40,930 donations** from Saudi Arabia's Ehsan platform. The project connects data cleaning, statistical analysis, exploratory modelling, an interactive Arabic dashboard, and an executive report to identify **testable** opportunities—not to claim causal impact.
 
-[![RIFDAN Arabic dashboard preview](https://raw.githubusercontent.com/ziyadell/RIFDAN-Data-Analytics/main/assets/dashboard-preview.png)](https://ziyadell.github.io/RIFDAN-Data-Analytics/outputs/dashboard/RIFDAN_Dashboard.html)
+<p align="center">
+  <a href="https://ziyadell.github.io/RIFDAN-Data-Analytics/outputs/dashboard/RIFDAN_Dashboard.html"><img src="docs/dashboard.gif" width="860" alt="RIFDAN dashboard tabs on desktop and phone"></a>
+</p>
 
 **[Explore the interactive dashboard](https://ziyadell.github.io/RIFDAN-Data-Analytics/outputs/dashboard/RIFDAN_Dashboard.html)** · **[Read the executive report](report/executive_summary.pdf)** · **[View the analysis notebook](analysis.ipynb)**
 
